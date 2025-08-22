@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Pokémon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="./main.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-search"></i> Buscador de Pokémon</h1>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="pokemon-input" placeholder="Ingresa el nombre o ID de un Pokémon...">
+            <button id="search-btn">Buscar</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="pokeball"></div> Buscando Pokémon...
+        </div>
+        
+        <div class="error" id="error">
+            <i class="fas fa-exclamation-triangle"></i> <span id="error-text"></span>
+        </div>
+        
+        <div class="card" id="pokemon-card">
+            <div class="card-header">
+                <div class="pokemon-id">#<span id="pokemon-id"></span></div>
+                <h2 class="pokemon-name" id="pokemon-name"></h2>
+            </div>
+            
+            <div class="pokemon-image">
+                <img id="pokemon-img" src="" alt="">
+            </div>
+            
+            <div class="pokemon-types">
+                <div class="type" id="type-1"></div>
+                <div class="type" id="type-2"></div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value" id="pokemon-weight"></div>
+                    <div class="stat-name">Peso (kg)</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="pokemon-height"></div>
+                    <div class="stat-name">Altura (m)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
